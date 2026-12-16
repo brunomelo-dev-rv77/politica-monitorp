@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Política de Privacidade — Monitor de Ponto</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    .app-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      color: var(--text);
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      color: var(--muted);
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="app-tag">Política de Privacidade do Aplicativo</span>
+      <h1>Monitor de Ponto</h1>
+      <p class="meta">
+        <strong>Última atualização:</strong> 16 de dezembro de 2026 &nbsp;|&nbsp;
+        <strong>Responsável:</strong> [Seu Nome ou Razão Social]
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Escopo desta Política</h2>
+      <p>
+        Esta Política de Privacidade aplica-se especificamente ao aplicativo móvel <strong>Monitor de Ponto</strong>
+        ([Nome do Pacote / App ID, ex.: br.com.exemplo.monitorponto]) e descreve de forma transparente como o
+        aplicativo trata informações quando você consulta horários de ponto, visualiza indicadores de jornada,
+        configura alertas e dispara sincronizações por meio de um endpoint de API configurado por você.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Dados que o Aplicativo Coleta ou Acessa</h2>
+      <p>
+        O aplicativo <strong>Monitor de Ponto</strong> não exige criação de conta diretamente no app para leitura
+        básica da tela, mas pode processar as seguintes informações conforme a configuração e o uso:
+      </p>
+      <ul>
+        <li>
+          <strong>Dados de marcação de ponto e escala:</strong> horários registrados (como entrada, intervalos e saída),
+          data da marcação, origem/coletor informado pelo sistema de origem, horários previstos configurados e status
+          de notificação exibidos no painel.
+        </li>
+        <li>
+          <strong>Configurações definidas pelo usuário:</strong> endereço (URL) da API conectada, data selecionada para
+          consulta, janela de proximidade em minutos, preferência de intervalo de atualização e preferência de alertas
+          locais no dispositivo.
+        </li>
+        <li>
+          <strong>Permissões de notificação local:</strong> quando ativadas por você, o aplicativo solicita permissão
+          do sistema operacional para exibir alertas locais no aparelho sobre proximidade de horários previstos,
+          pendências/atrasos ou novas marcações retornadas pela API configurada.
+        </li>
+        <li>
+          <strong>Dados de rede/diagnóstico de requisição:</strong> o app realiza requisições HTTP/HTTPS para a URL da
+          API informada por você a fim de obter ou solicitar a atualização dos dados exibidos.
+        </li>
+      </ul>
+      <p>
+        As credenciais de acesso ao portal de origem (quando utilizadas pelo serviço/coletor de automação) são
+        configuradas no ambiente de backend/serviço e não são vendidas ou utilizadas para publicidade.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Como Usamos as Informações</h2>
+      <ul>
+        <li>Exibir horários de ponto, comparação entre previsto e realizado, tempo trabalhado estimado e próximos pontos.</li>
+        <li>Calcular indicadores de proximidade e disparar alertas visuais ou notificações locais conforme suas preferências.</li>
+        <li>Executar consultas ou solicitações de sincronização solicitadas por você ou por atualização periódica ativa.</li>
+        <li>Manter o funcionamento técnico e a estabilidade da exibição das informações na interface do aplicativo.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Armazenamento, Retenção e Segurança</h2>
+      <p>
+        As preferências de interface ficam no estado do aplicativo durante o uso, e os registros consultados são
+        retornados pela API/base conectada conforme a configuração do ambiente onde o serviço é executado.
+      </p>
+      <p>
+        Recomendamos utilizar conexões <strong>HTTPS</strong> com certificado SSL válido entre o aplicativo e a API,
+        manter o ambiente de backend protegido e evitar expor endpoints sensíveis sem controle de acesso adequado.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Compartilhamento de Dados com Terceiros</h2>
+      <p>
+        O aplicativo <strong>Monitor de Ponto</strong> <strong>não vende</strong> dados de usuários a terceiros nem
+        utiliza redes de anúncios comportamentais. O compartilhamento ou tráfego de dados ocorre apenas nos seguintes casos:
+      </p>
+      <ul>
+        <li>
+          <strong>Servidor/API configurado pelo usuário:</strong> os dados consultados ou enviados na requisição são
+          trocados diretamente com o endereço de API definido nas configurações do aplicativo.
+        </li>
+        <li>
+          <strong>Provedores de infraestrutura ou serviços explicitamente integrados:</strong> caso você hospede a API
+          ou serviços auxiliares em provedores de nuvem ou serviços de notificação configurados no seu ambiente, o
+          tráfego passa pela infraestrutura desses provedores de acordo com suas respectivas políticas.
+        </li>
+        <li>
+          <strong>Obrigação legal ou proteção de direitos:</strong> quando exigido por lei, ordem judicial ou autoridade
+          competente.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Direitos e Controles do Usuário</h2>
+      <ul>
+        <li>Você pode alterar ou remover a URL da API configurada a qualquer momento nas configurações do app.</li>
+        <li>Você pode ativar ou desativar notificações locais a qualquer momento pelo interruptor no app ou nas configurações do dispositivo.</li>
+        <li>Para dúvidas, solicitações ou remoção de dados sob sua administração, entre em contato pelo canal indicado abaixo.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Privacidade de Crianças</h2>
+      <p>
+        Este aplicativo é voltado ao acompanhamento de rotina e horários de trabalho e não se destina a crianças,
+        nem coleta intencionalmente dados pessoais de menores de idade.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Alterações nesta Política</h2>
+      <p>
+        Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo ou
+        requisitos regulatórios. A versão vigente estará sempre disponível neste mesmo endereço público, com a data de
+        atualização indicada no topo.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        <strong>Contato para suporte e privacidade:</strong>
+        <a href="mailto:[seu-email@dominio.com]">[seu-email@dominio.com]</a>
+        &nbsp;|&nbsp;
+        <strong>URL da Política:</strong> [https://seudominio.com/privacy.html]
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
